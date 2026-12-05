@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
@@ -88,7 +89,7 @@ fun EditLimitSheet(
                 } else if (pending != null && !isNew) Txt(S.REPLACES_PENDING, EnoughType.label, c.dim, Modifier.padding(top = 10.dp))
                 Row(Modifier.fillMaxWidth().padding(top = 18.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     if (!isNew) {
-                        EnoughButton(S.REMOVE, onRemove, Modifier.weight(1.15f), BtnStyle.DANGER, small = true, enabled = !pendingRemove)
+                        EnoughButton(S.REMOVE, onRemove, Modifier.weight(1.15f).heightIn(min = 56.dp), BtnStyle.DANGER, small = true, enabled = !pendingRemove)
                     }
                     EnoughButton(
                         when { same -> S.NO_CHANGE; raising -> S.REQUEST_24H; isNew -> S.SET_LIMIT; else -> S.APPLY_NOW },
