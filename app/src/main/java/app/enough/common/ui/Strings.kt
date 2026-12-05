@@ -101,4 +101,16 @@ object S {
     const val APPLY_NOW = "APPLY NOW"
     const val NO_CHANGE = "NO CHANGE"
     const val REPLACES_PENDING = "A NEW REQUEST REPLACES THE PENDING ONE"
+
+    const val CONFIRM = "CONFIRM"
+    const val CONFIRM_REMOVE_TITLE = "REMOVE LIMIT?"
+    const val CONFIRM_REMOVE_BODY = "The limit stays on for 24 more hours, then it is removed."
+    const val CONFIRM_RAISE_TITLE = "REQUEST MORE TIME?"
+    const val CONFIRM_RAISE_BODY = "The current limit stays until the new one starts in 24 hours."
+    const val CONFIRM_LOWER_TITLE = "LOWER LIMIT?"
+    const val CONFIRM_LOWER_BODY = "Applies now. Raising it back takes 24 hours."
+    const val CONFIRM_SET_TITLE = "SET LIMIT?"
+    const val CONFIRM_SET_BODY = "Applies now. Raising or removing it takes 24 hours."
+    const val CONFIRM_ADD_TITLE = "SET LIMITS?"
+    const val CONFIRM_ADD_BODY = "Applies now. Raising or removing a limit takes 24 hours."
 }
